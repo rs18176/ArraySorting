@@ -1,0 +1,4 @@
+#ignore to push the folder bin and obj to git repository
+# Ignore build results
+[Bb]in/
+[Oo]bj/
